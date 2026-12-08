@@ -40,7 +40,8 @@ public class Main {
                 int ny = y + dy[i];
                 if (nx < 0 || nx >= n || ny < 0 || ny >= m) continue;
                 if (visited[nx][ny]) continue;
-
+                
+                // 최단거리 비용인 0부터 탐색
                 if (map[nx][ny] == 0) {
                     dq.offerFirst(new int[]{nx, ny, cost});
                 } else {
